@@ -42,13 +42,13 @@
 .process-card {
     padding: 30px;
     border-left: 2px solid var(--accent);
-    background-color: var(--bg);
+    background-color: #F5F1E9;
 }
 
 .process-card span {
     font-family: 'Playfair Display', serif;
     font-size: 35px;
-    color: var(--accent);
+    color: #8B7865;
 }
 
 .process-card h3 {
