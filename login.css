@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> testing
 /* LOGIN PAGE */
 
 .login-page {
@@ -40,7 +45,11 @@
 }
 
 .login-subtitle {
+<<<<<<< HEAD
     color: #8B7865;
+=======
+    color: var(--accent);
+>>>>>>> testing
     font-size: 12px;
     letter-spacing: 3px;
     margin-bottom: 12px;
@@ -89,7 +98,11 @@
 }
 
 .login-submit:hover {
+<<<<<<< HEAD
     background-color:#8B7865;
+=======
+    background-color: var(--accent);
+>>>>>>> testing
 }
 
 .login-note {
@@ -115,4 +128,8 @@
         width: 100%;
         padding: 45px 8%;
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> testing
