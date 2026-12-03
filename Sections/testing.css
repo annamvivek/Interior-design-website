@@ -1,0 +1,151 @@
+/* ==========================
+   HEADER AND NAVIGATION
+========================== */
+:root {
+    --bg: #F5F1E9;
+    --secondary: #D9CBB8;
+    --accent: #8B7865;
+    --dark: #292720;
+    --green: #354638;
+    --white: #FFFFFF;
+}
+/* GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #292720;
+    background-color: #F5F1E9;
+}
+
+/* COMMON SECTION STYLING */
+
+.section {
+    padding: 90px 7%;
+}
+
+/* COMMON SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* COMMON BUTTON */
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    background-color: #354638;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background-color: #8B7865;
+}
+
+.header {
+    width: 100%;
+    padding: 20px 5%;
+    background-color: var(--secondary);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* LOGO */
+
+.logo {
+    text-decoration: none;
+    color: var(--dark);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.navbar a:hover {
+    color: var(--accent);
+}
+
+/* CONSULTATION LINK */
+
+.navbar .nav-cta {
+    color: white;
+    background-color: var(--green);
+    padding: 11px 17px;
+    border-radius: 25px;
+}
+
+.navbar .nav-cta:hover {
+    background-color: var(--accent);
+    color: white;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn {
+    text-decoration: none;
+    color: white;
+    background-color: var(--green);
+    padding: 11px 24px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.login-btn:hover {
+    background-color: var(--accent);
+}
