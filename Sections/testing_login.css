@@ -1,0 +1,319 @@
+/* LOGIN PAGE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #292720;
+    background-color: #F5F1E9;
+}
+
+:root {
+    --bg: #F5F1E9;
+    --secondary: #D9CBB8;
+    --accent: #8B7865;
+    --dark: #292720;
+    --green: #354638;
+    --white: #FFFFFF;
+}
+
+
+/* =================================
+   COMMON STYLES
+================================= */
+
+.section {
+    padding: 90px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.section-heading span {
+    color: #777;
+    font-size: 15px;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    background-color: var(--green);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background-color: var(--accent);
+}
+
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    background-color: var(--bg);
+}
+
+.login-image {
+    width: 50%;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(20, 20, 15, 0.15), rgba(20, 20, 15, 0.15)), url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200");
+    background-size: cover;
+    background-position: center;
+}
+
+.login-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 10%;
+}
+
+.login-logo {
+    color: var(--dark);
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 55px;
+}
+
+.login-logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.login-subtitle {
+    color: #8B7865;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.login-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.login-description {
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.login-field {
+    margin-bottom: 20px;
+}
+
+.login-field label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.login-field input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D9CBB8;
+    background-color: white;
+    font-family: inherit;
+}
+
+.login-submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--green);
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.login-submit:hover {
+    background-color:#8B7865;
+}
+
+.login-note {
+    margin-top: 18px;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.back-home {
+    margin-top: 25px;
+    color: var(--green);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .login-image {
+        display: none;
+    }
+
+    .login-content {
+        width: 100%;
+        padding: 45px 8%;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .styles-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .popular {
+        transform: none;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        gap: 35px;
+    }
+
+}
+
+
+
+@media (max-width: 650px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .services-grid,
+    .projects-grid,
+    .styles-grid,
+    .pricing-grid,
+    .process-grid,
+    .testimonial-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+    .stats {
+        gap: 30px;
+    }
+
+    .stats div {
+        width: 40%;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .consultation-form {
+        padding: 25px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+}
+
