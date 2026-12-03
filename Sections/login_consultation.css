@@ -1,0 +1,121 @@
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.testimonial-card {
+    padding: 35px;
+    background-color: white;
+    border: 1px solid #E5DED3;
+}
+
+.stars {
+    color: #B69A79;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.testimonial-card p {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.testimonial-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+.testimonial-card span {
+    display: block;
+    font-size: 12px;
+    color: #888;
+    margin-top: 7px;
+}
+
+
+
+
+.consultation {
+    background-color: #EBE5DA;
+}
+
+.consultation-form {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    background-color: white;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.consultation-form label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.consultation-form input,
+.consultation-form select,
+.consultation-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    background-color: #FAF9F6;
+    font-family: inherit;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.consultation-form input:focus,
+.consultation-form select:focus,
+.consultation-form textarea:focus {
+    border-color: #8B7865;
+}
+
+.consultation-form textarea {
+    resize: vertical;
+}
+
+.form-note {
+    font-size: 11px;
+    color: #888;
+    margin-top: 15px;
+}
+
+
+
+.faq {
+    background-color: white;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq details {
+    padding: 22px;
+    border-bottom: 1px solid #ddd;
+}
+
+.faq summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.faq details p {
+    margin-top: 18px;
+    color: #777;
+    line-height: 1.8;
+    font-size: 14px;
+}
